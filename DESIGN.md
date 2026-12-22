@@ -1,5 +1,5 @@
 ---
-name: Grace Hayab
+name: Zenom Hayab
 description: A minimal portfolio for a social media manager.
 colors:
   paper: "#ffffff"
@@ -28,11 +28,11 @@ rounded:
   base: "0.125rem"
 ---
 
-# Design System: Grace Hayab
+# Design System: Zenom Hayab
 
 ## Direction
 
-An open, quiet portfolio for a social media manager. The design prioritizes Grace's name, work, and contact details, with restrained type hierarchy, generous whitespace, and no card stacks, shadows, or decorative image geometry.
+An open, quiet portfolio for a social media manager. The design prioritizes Zenom's name, work, and contact details, with restrained type hierarchy, generous whitespace, and no card stacks, shadows, or decorative image geometry.
 
 ## Color
 

@@ -381,6 +381,16 @@
   text-transform: uppercase;
 }
 
+.editorial-hero-image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+}
+
 .editorial-section {
   position: relative;
   scroll-margin-top: 5rem;

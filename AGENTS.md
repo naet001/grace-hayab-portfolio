@@ -1,4 +1,4 @@
-# Grace Hayab Portfolio - Project Instructions
+# Zenom Hayab Portfolio - Project Instructions
 
 ## Project Overview
 Personal portfolio website built with **React 19 + TypeScript + Vite 8 + shadcn/ui v4** using the **base-nova** design system. Features an infinite image carousel, services, achievements, reviews, pricing, and contact sections.

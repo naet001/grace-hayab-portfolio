@@ -6,7 +6,7 @@ export function Footer() {
       <div className="editorial-footer-inner mx-auto flex flex-col gap-3 px-6 text-sm sm:flex-row sm:items-center sm:justify-between">
         <p className="editorial-footer-copyright">
           <Copyright className="editorial-footer-icon" aria-hidden="true" />©
-          2026 Grace Hayab. All rights reserved.
+          2026 Zenom Hayab. All rights reserved.
         </p>
         <a
           href="#hero"

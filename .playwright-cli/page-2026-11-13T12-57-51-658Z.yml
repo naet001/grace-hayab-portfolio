@@ -1,19 +1,19 @@
 - generic [ref=e3]:
   - banner [ref=e4]:
     - generic [ref=e5]:
-      - link "Grace Hayab" [ref=e6] [cursor=pointer]:
+      - link "Zenom Hayab" [ref=e6] [cursor=pointer]:
         - /url: "#hero"
       - button "Open menu" [ref=e11] [cursor=pointer]:
         - generic [ref=e13]: Menu
   - main [ref=e14]:
     - generic [ref=e16]:
       - generic [ref=e17]:
-        - heading "Grace Hayab" [level=1] [ref=e18]
+        - heading "Zenom Hayab" [level=1] [ref=e18]
         - paragraph [ref=e19]: Social Media Manager
         - paragraph [ref=e20]: A short introduction goes here. This is a placeholder hero section for a clear, minimal personal portfolio.
       - figure "Hero image placeholder" [ref=e21]:
         - generic [aria-hidden] [ref=e22]: Image here
-        - generic [ref=e23]: Portfolio · Grace Hayab
+        - generic [ref=e23]: Portfolio · Zenom Hayab
     - generic [ref=e25]:
       - heading "Bio" [level=2] [ref=e27]
       - generic [ref=e28]:
@@ -108,6 +108,6 @@
           - generic [ref=e134]: Get in touch
   - contentinfo [ref=e135]:
     - generic [ref=e136]:
-      - paragraph [ref=e137]: © 2026 Grace Hayab. All rights reserved.
+      - paragraph [ref=e137]: © 2026 Zenom Hayab. All rights reserved.
       - link "Back to top" [ref=e138] [cursor=pointer]:
         - /url: "#hero"

@@ -6,29 +6,27 @@ export function Hero() {
       <div className="editorial-hero-grid mx-auto">
         <div className="editorial-hero-copy">
           <h1>
-            Grace <span>Hayab</span>
+            Zenom <span>Hayab</span>
           </h1>
           <p className="editorial-role">
             <Megaphone className="editorial-role-icon" aria-hidden="true" />
-            Social Media Manager
+            Brand Strategist
           </p>
           <p>
             A short introduction goes here. This is a placeholder hero section
             for a clear, minimal personal portfolio.
           </p>
         </div>
-        <figure
-          className="editorial-hero-art"
-          aria-label="Hero image placeholder"
-        >
-          <div
-            className="editorial-image-placeholder editorial-image-placeholder--hero"
-            aria-hidden="true"
-          >
-            Image here
-          </div>
+        <figure className="editorial-hero-art">
+          <img
+            className="editorial-hero-image"
+            src="/images/hero-image.jpg"
+            alt="Zenom Hayab"
+            width={3499}
+            height={5057}
+          />
           <figcaption className="editorial-hero-caption">
-            Portfolio · Grace Hayab
+            Portfolio · Zenom Hayab
           </figcaption>
         </figure>
       </div>

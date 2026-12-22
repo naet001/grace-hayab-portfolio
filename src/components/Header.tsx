@@ -23,7 +23,7 @@ const primaryNavItems = [
 
 const moreNavItems = [
   { label: "Bio", href: "#bio", icon: UserRound },
-  { label: "Meet Grace", href: "#meet-grace", icon: Play },
+  { label: "Meet Zenom", href: "#meet-zenom", icon: Play },
   { label: "Achievements", href: "#achievements", icon: Award },
   { label: "Reviews", href: "#reviews", icon: MessageSquareText },
 ]
@@ -32,7 +32,7 @@ const mobileNavItems = [
   { label: "Home", href: "#hero", icon: House },
   { label: "Bio", href: "#bio", icon: UserRound },
   { label: "Work", href: "#content", icon: Video },
-  { label: "Meet Grace", href: "#meet-grace", icon: Play },
+  { label: "Meet Zenom", href: "#meet-zenom", icon: Play },
   { label: "Services", href: "#services", icon: BriefcaseBusiness },
   { label: "Achievements", href: "#achievements", icon: Award },
   { label: "Reviews", href: "#reviews", icon: MessageSquareText },
@@ -93,7 +93,7 @@ export function Header() {
             <path d="M2 2h20v7H9v13H2z" fill="currentColor" />
             <path d="M13 13h9v9h-9z" fill="var(--brand-blue)" />
           </svg>
-          Grace Hayab
+          Zenom Hayab
         </a>
         <div className="editorial-navigation" ref={navigationRef}>
           <button

@@ -12,7 +12,7 @@ Small businesses and people who want to grow, looking for social media managemen
 
 ## Product Purpose
 
-A portfolio for Grace Hayab, a social media manager. It presents her biography, portfolio imagery, services, achievements, reviews, pricing, and contact information.
+A portfolio for Zenom Hayab, a social media manager. It presents her biography, portfolio imagery, services, achievements, reviews, pricing, and contact information.
 
 ## Positioning
 
@@ -27,11 +27,11 @@ Visitors review the portfolio and can navigate its existing sections before reac
 - The site uses React, TypeScript, Vite, Tailwind CSS, and shadcn/ui.
 - Preserve the existing section order, copy, functionality, responsive behavior, light-only color scheme, and carousel motion.
 - The confirmed palette is white, black, and blue `#0077b6`.
-- Current section copy and imagery are placeholders; retain them unless Grace provides replacements.
+- Current section copy and imagery are placeholders; retain them unless Zenom provides replacements.
 
 ## Brand Commitments
 
-- Portfolio name: Grace Hayab.
+- Portfolio name: Zenom Hayab.
 - Profession: Social Media Manager.
 - Use white, black, and `#0077b6` as the palette.
 

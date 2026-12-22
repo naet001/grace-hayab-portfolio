@@ -1,10 +1,10 @@
-# Grace Hayab Portfolio
+# Zenom Hayab Portfolio
 
 A modern, responsive personal portfolio website built with React 19, TypeScript, and Vite 8.
 
 ## Preview
 
-[Live Demo](https://grace-hayab-portfolio.vercel.app)
+[Live Demo](https://zenom-hayab-portfolio.vercel.app)
 
 ## Features
 

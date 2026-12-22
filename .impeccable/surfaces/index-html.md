@@ -18,8 +18,8 @@ related_targets: ["src/index.css"]
 ## Direction
 
 - Mid-century magazine identity: two-column editorial layout, oversized display typography, recurring geometric frame-and-signal mark, strong rules, and deliberate negative space.
-- Memorable moment: the first viewport pairs Grace Hayab’s large split-color name with a high-contrast, abstract image field.
+- Memorable moment: the first viewport pairs Zenom Hayab’s large split-color name with a high-contrast, abstract image field.
 
 ## Unresolved
 
-- Replace existing placeholder copy and imagery only when Grace provides approved materials.
+- Replace existing placeholder copy and imagery only when Zenom provides approved materials.

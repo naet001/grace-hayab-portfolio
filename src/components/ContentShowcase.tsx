@@ -15,7 +15,7 @@ export function ContentShowcase() {
   return (
     <Section id="content" title="Selected Content">
       <p className="editorial-content-note">
-        Three-second placeholders are ready to replace with Grace&apos;s videos.
+        Three-second placeholders are ready to replace with Zenom&apos;s videos.
       </p>
       <div className="editorial-content-grid">
         {clips.map((clip) => (

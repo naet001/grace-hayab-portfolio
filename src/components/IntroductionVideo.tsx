@@ -7,16 +7,16 @@ import {
 
 export function IntroductionVideo() {
   return (
-    <Section id="meet-grace" title="Meet Grace">
+    <Section id="meet-zenom" title="Meet Zenom">
       <figure className="editorial-intro-video">
         <VideoSlot
-          title="Meet Grace"
+          title="Meet Zenom"
           variant="content"
           src={placeholderVideoSrc}
           poster={placeholderVideoPoster}
         />
         <figcaption className="editorial-video-caption">
-          Three-second placeholder · Replace with Grace&apos;s introduction
+          Three-second placeholder · Replace with Zenom&apos;s introduction
         </figcaption>
       </figure>
     </Section>
