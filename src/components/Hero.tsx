@@ -13,8 +13,8 @@ export function Hero() {
             Brand Strategist
           </p>
           <p>
-            A short introduction goes here. This is a placeholder hero section
-            for a clear, minimal personal portfolio.
+            People need to see the GREAT work that YOU do and I&apos;m here to
+            make sure that happens!
           </p>
         </div>
         <figure className="editorial-hero-art">

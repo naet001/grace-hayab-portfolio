@@ -1,5 +1,5 @@
 import { Section } from "@/components/Section"
-import { Mail, MapPin, Phone } from "lucide-react"
+import { Mail, MapPin } from "lucide-react"
 
 export function Contact() {
   return (
@@ -9,19 +9,13 @@ export function Contact() {
           <p className="editorial-contact-method">
             <Mail className="editorial-contact-icon" aria-hidden="true" />
             <span>
-              <span className="font-medium">Email:</span> hello@example.com
-            </span>
-          </p>
-          <p className="editorial-contact-method">
-            <Phone className="editorial-contact-icon" aria-hidden="true" />
-            <span>
-              <span className="font-medium">Phone:</span> +00 000 000 000
+              <span className="font-medium">Email:</span> zenomhayab@gmail.com
             </span>
           </p>
           <p className="editorial-contact-method">
             <MapPin className="editorial-contact-icon" aria-hidden="true" />
             <span>
-              <span className="font-medium">Location:</span> City, Country
+              <span className="font-medium">Location:</span> Jos, Nigeria
             </span>
           </p>
         </div>

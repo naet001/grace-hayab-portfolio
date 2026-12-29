@@ -17,10 +17,10 @@ export function App() {
       <main>
         <Hero />
         <Bio />
+        <Achievements />
         <ContentShowcase />
         <IntroductionVideo />
         <Services />
-        <Achievements />
         <Reviews />
         <Pricing />
         <Contact />
